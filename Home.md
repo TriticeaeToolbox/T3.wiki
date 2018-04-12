@@ -1,5 +1,3 @@
-Welcome to the T3 wiki!
-
 # GWAS Results
 For each assembly the follow analysis was run
 * Markers aligned to assembly using BLAST
