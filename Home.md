@@ -14,7 +14,7 @@
   1. Adding track
   2. Creating new JBrowse Genome 
 * Analysis
-  1. Run GWAS analysis (rrBLUP)
+  1. [Run GWAS analysis](https://github.com/TriticeaeToolbox/T3/wiki/Reports-GWAS) (rrBLUP)
   2. Load QTL results (qtl_anotations)
   2. Run Variant Effect Predictor (ensemblVEP)
   4. Load VEP results (vep_annotations)
