@@ -14,9 +14,9 @@
   1. Adding track
   2. Creating new JBrowse Genome 
 * Analysis
-  1. GWAS
-     run GWAS analysis (rrBLUP)
-     load QTL results (qtl_anotations)
-  2. Variant Effect Report
+  1. Run GWAS analysis (rrBLUP)
+  2. Load QTL results (qtl_anotations)
+  2. Run Variant Effect Predictor (ensemblVEP)
+  4. Load VEP results (vep_annotations)
   3. Marker Synonym Report
 
