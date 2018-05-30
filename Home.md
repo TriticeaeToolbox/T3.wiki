@@ -19,4 +19,8 @@
   2. Run Variant Effect Predictor (ensemblVEP)
   4. Load VEP results (vep_annotations)
   3. Marker Synonym Report
+* Database caches
+  1. Content Status
+  2. allele-byline
+  3. allele-bymarker
 
