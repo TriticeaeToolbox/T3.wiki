@@ -1,16 +1,11 @@
-# GWAS Results
-For each assembly the follow analysis was run
-* Markers aligned to assembly using BLAST
-  1. blast-iwgsc.php
-  2. parse-blast.php
-  * reads BLAST output
-  * writes significant matches to blast.results.txt
-  3. load-marker-report.php
-  * reads blast.results.txt
-  * adds marker_uid
-  * writes best match for each marker to file marker-report.csv for loading into database table marker_report_reference
-* Markers assigned to nearest gene (within 1MB)
-  1. get-gene-RefSeq.php
-  * reads gene information from gff3 file
-  * reads location information from specified physical map
-  * writes marker, location, and gene information to table qtl_annotations
+# Scripts to manage website and database
+
+* Data Loading
+  1. Loading GBS genotype data
+  2. Loading genome assembly from Ensembl
+  3. Loading genome annotation from Ensembl
+  4. Loading pathway information from plant.reactome
+  5. Loading metabolite databases 
+* Loading GBS genotype data
+* Creating BLAST database
+* Adding JBrowse track
