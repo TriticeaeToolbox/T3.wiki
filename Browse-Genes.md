@@ -1,0 +1,3 @@
+The "assemblies" table stores which genome assemblies are available in the T3 database. After selecting the assembly you can search by gene_id, name, or description. The gene_annotation table is indexed using "gene_id and description" so it can be searched using the "Quick Search".
+
+Loading the assemblies and gene_annotations tables is described [here](https://github.com/TriticeaeToolbox/T3/wiki/LoadGeneAnnotation). 
