@@ -20,7 +20,7 @@
   4. Load VEP results (vep_annotations)
   3. Marker Synonym Report
 * Browse
-  1. Genes
+  1. [Genes](https://github.com/TriticeaeToolbox/T3/wiki/Browse-Genes)
   2. Pathways
 * Database caches
   1. Content Status
