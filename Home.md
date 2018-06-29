@@ -8,7 +8,7 @@
   5. Loading metabolite reference
   6. Loading metabolite profile 
 * Loading GBS genotype data
-* Creating BLAST database
+* [Creating BLAST Database](https://github.com/TriticeaeToolbox/T3/wiki/Creating-BLAST-Database)
 * Creating Physical Map from genome assembly
 * JBrowse
   1. Adding track
