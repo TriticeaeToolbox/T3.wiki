@@ -24,6 +24,9 @@
   2. Pathways
 * Database caches
   1. Content Status
-  2. allele-byline
-  3. allele-bymarker
+  2. allele_cache
+  3. allele-byline
+  4. allele-bymarker
+  5. allele_bymarker_exp
+  6. allele_byline_exp
 
