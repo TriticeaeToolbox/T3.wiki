@@ -28,8 +28,10 @@
   3. allele-byline
   4. allele-bymarker
   5. [allele_bymarker_exp](https://github.com/TriticeaeToolbox/T3/wiki/allele_bymarker_exp)
-     allele_bymarker_exp_101
-     allele_bymarker_exp_ACTG
-     allele_bymarker_expidx
-  6. allele_byline_exp_ACTG, allele_byline_expidx
+     * allele_bymarker_exp_101
+     * allele_bymarker_exp_ACTG
+     * allele_bymarker_expidx
+  6. [allele_byline_exp](https://github.com/TriticeaeToolbox/T3/wiki/allele_byline_exp)
+     * allele_byline_exp_ACTG
+     * allele_byline_expidx
 
